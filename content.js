@@ -43,6 +43,7 @@ ARTICLE_CONTENT['greek-rental'] = `
 <h2>Why Structure Matters Before You Sign Anything</h2>
 <p>The Greek rental market rewards investors who understand it. We are not here to sell you a property. We are here to make sure the property you buy does what you need it to do.</p>
 <p style="font-size:0.85rem;color:var(--sage-deep);margin-top:24px;">Full article published at investmentvisa.com. Reproduced here as a portfolio sample.</p>
+<p style="margin-top:14px;"><a href="https://docs.google.com/document/d/1Ks_wxvJ8x5lSeCtAUa0bkhYMl9aU21KvKclAyFJfeho/edit?tab=t.0" target="_blank" rel="noopener" class="card-link">View full version on Google Docs →</a></p>
 `;
 
 ARTICLE_CONTENT['scaleup'] = `
@@ -72,6 +73,7 @@ ARTICLE_CONTENT['scaleup'] = `
 <h2>Closing Thoughts</h2>
 <p>The Scale-Up visa offers a more straightforward route to work and eventually live in the UK. You only need to fulfil the requirements by working with the sponsoring company for six months. Afterwards, you practically control your own fate.</p>
 <p style="font-size:0.85rem;color:var(--sage-deep);margin-top:24px;">Full article published at iasservices.org.uk. Reproduced here as a portfolio sample.</p>
+<p style="margin-top:14px;"><a href="https://docs.google.com/document/d/15upsPJo-fza4njsLchlRmkPRVylwbWwW1-wnmTD5ohI/edit?tab=t.0#heading=h.tv7f3m8oxekk" target="_blank" rel="noopener" class="card-link">View full version on Google Docs →</a></p>
 `;
 
 ARTICLE_CONTENT['livability'] = `
